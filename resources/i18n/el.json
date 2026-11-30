@@ -3,6 +3,7 @@
 		"authors": [
 			"Giannaras99",
 			"Glavkos",
+			"Jimkats",
 			"Neriah",
 			"Nikosguard"
 		]
@@ -13,5 +14,6 @@
 	"chameleon-notloggedin": "Δεν έχετε συνδεθεί",
 	"chameleon-newmessages": "Έχετε νέα μηνύματα.",
 	"chameleon-nonewmessages": "Δεν έχετε νέα μηνύματα.",
+	"chameleon-search-aria-label": "Μετάβαση στη σελίδα",
 	"chameleon-toggler": "Μενού"
 }
